@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvertU | Navegación Funcional</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-container">
+            <a href="#principales">
+                <img src="images/invertu-logo.png" alt="InvertU Logo" class="logo-icon">
+            </a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#principales" class="nav-button active" data-page="principales">Principales</a>
+            <a href="#nosotros" class="nav-button" data-page="nosotros">Nosotros</a>
+            <a href="#funciones" class="nav-button" data-page="funciones">Funciones</a>
+            <a href="#testimonios" class="nav-button" data-page="testimonios">Testimonios</a>
+            <a href="#guia-de-uso" class="nav-button" data-page="guia-de-uso">Guía de uso</a>
+        </nav>
+
+        <div class="search-bar-container">
+            <div class="search-icon-container">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="search-icon">
+                    <path d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <input type="text" id="search-input" placeholder="buscar" class="search-input" readonly>
+            <button class="close-icon-container" id="clear-search">
+                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="close-icon">
+                    <path d="M6 18L18 6M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="principales" class="section-content section-principales">
+            <h1 class="section-title-green">Página Principal (Home)</h1>
+            <p>Aquí irá el contenido principal de InvertU, la plataforma #1 de finanzas personales.</p>
+            <div class="spacer"></div>
+        </section>
+
+        <section id="nosotros" class="section-content section-nosotros">
+            <h1 class="section-title-amber">Quiénes Somos</h1>
+            <p>Somos una startup tecnológica creada por jóvenes universitarios para fortalecer la educación financiera.</p>
+            <p>Misión, Visión y Valores se detallarán aquí.</p>
+            <div class="spacer"></div>
+        </section>
+        
+        <section id="funciones" class="section-content section-funciones">
+            <h1 class="section-title-green">Funciones de la App</h1>
+            <p>Lista de funcionalidades: Dashboard, Chatbot, Gestión de metas de ahorro, etc.</p>
+            <div class="spacer"></div>
+        </section>
+
+        <section id="testimonios" class="section-content section-testimonios">
+            <h1 class="section-title-amber">Testimonios de Clientes</h1>
+            <p>Aquí se mostrarán las reseñas y la satisfacción de nuestros más de 200,000 usuarios.</p>
+            <div class="spacer"></div>
+        </section>
+
+        <section id="guia-de-uso" class="section-content section-guia">
+            <h1 class="section-title-green">Guía de Uso (Cómo funciona)</h1>
+            <p>Los 6 pasos para tomar control de tus finanzas con InvertU: Descarga, Crea Cuenta, Registra Finanzas, etc.</p>
+            <div class="spacer"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

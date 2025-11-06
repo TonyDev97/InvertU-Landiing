@@ -1,0 +1,118 @@
+/* Variables de Color */
+:root {
+    --color-green-dark: #1F844A;
+    --color-green-light: #239353;
+    --color-amber: #FFB900;
+    --color-white: #FFFFFF;
+    --color-search-bg: #BDBABA;
+    --color-text-dark: #263238;
+    --color-icon-dark: #4D4D4D;
+    --color-background-soft: #F5F7FA;
+    --color-section-bg-odd: #E0E0E0; /* Gris claro para alternar secciones */
+}
+
+/* Estilos Generales y Tipografía */
+body {
+    font-family: 'Lato', Arial, sans-serif;
+    margin: 0;
+    padding-top: 105px; /* Espacio para el logo de 95px */
+    background-color: var(--color-background-soft);
+    color: #1D1B20;
+}
+
+/* ================== BARRA DE NAVEGACIÓN (HEADER) ================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 40px;
+    background-color: var(--color-white); /* FONDO BLANCO */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+}
+
+/* Estilos del Logo (95px) */
+.logo-icon { 
+    height: 95px; /* TAMAÑO SOLICITADO */
+}
+
+/* Botones y Búsqueda (sin cambios) */
+.nav-links { display: flex; gap: 15px; }
+.nav-button {
+    background-color: var(--color-green-dark);
+    color: var(--color-white);
+    text-decoration: none; 
+    padding: 12px 25px; 
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+.nav-button:hover { background-color: var(--color-green-light); }
+.nav-button.active {
+    background-color: var(--color-green-light); 
+    transform: translateY(-2px); 
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+/* ================== BARRA DE BÚSQUEDA ================== */
+.search-bar-container {
+    display: flex;
+    align-items: center;
+    background-color: var(--color-search-bg); /* Color gris de la captura */
+    border-radius: 8px;
+    overflow: hidden; 
+    width: 280px; /* Ancho ajustado */
+    height: 45px;
+    padding-right: 5px;
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    padding: 0 10px;
+    background: transparent;
+    color: var(--color-text-dark); /* Texto de entrada oscuro */
+    font-size: 16px;
+    outline: none;
+    height: 100%;
+    font-weight: 400; /* Lato Regular */
+    padding-left: 0; /* Ya que el icono se encarga del padding izquierdo */
+}
+
+/* Ocultar la 'x' inicialmente */
+#clear-search { 
+    display: none; 
+    padding-right: 15px; /* Separación a la derecha */
+}
+
+
+/* ================== ESTILOS DE SECCIONES SIMPLIFICADAS ================== */
+
+.section-content {
+    min-height: 80vh; /* Asegura que cada sección ocupe casi toda la pantalla para el efecto de navegación */
+    padding: 80px 100px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* Alternamos colores de fondo para diferenciar las secciones */
+.section-content:nth-child(odd) {
+    background-color: var(--color-white);
+}
+
+.section-content:nth-child(even) {
+    background-color: var(--color-section-bg-odd);
+}
+
+.section-title-green { color: var(--color-green-dark); font-size: 40px; }
+.section-title-amber { color: var(--color-amber); font-size: 40px; }
+
+.spacer { 
+    height: 500px; /* Espacio extra para asegurar el scroll */
+}
